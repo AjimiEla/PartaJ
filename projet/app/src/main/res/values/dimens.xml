@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="marge_page">16dp</dimen>
+    <dimen name="marge_section">12dp</dimen>
+    <dimen name="rayon_carte">16dp</dimen>
+</resources>

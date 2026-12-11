@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.PartaJ" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primaire</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primaire_clair</item>
+        <item name="colorOnPrimaryContainer">@color/primaire_fonce</item>
+        <item name="colorSecondary">@color/secondaire</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/texte</item>
+        <item name="colorOutline">@color/contour</item>
+        <item name="android:windowBackground">@color/fond</item>
+        <item name="android:statusBarColor">@color/primaire_fonce</item>
+        <item name="android:navigationBarColor">@color/fond</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

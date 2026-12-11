@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">PartaJ</string>
+    <string name="sous_titre_app">Partagez les dépenses de votre groupe</string>
+
+    <!-- Accueil -->
+    <string name="titre_mes_groupes">Mes groupes</string>
+    <string name="hint_nom_groupe">Nom du nouveau groupe (ex. Colocation)</string>
+    <string name="creer_groupe">Créer le groupe</string>
+    <string name="aucun_groupe">Aucun groupe pour l\'instant. Créez-en un pour commencer.</string>
+    <string name="desc_supprimer_groupe">Supprimer le groupe</string>
+    <string name="dialogue_supprimer_groupe_titre">Supprimer le groupe ?</string>
+    <string name="dialogue_supprimer_groupe_message">Le groupe « %1$s », ses membres et ses dépenses seront supprimés.</string>
+
+    <!-- Groupe -->
+    <string name="titre_membres">Membres</string>
+    <string name="hint_nom_membre">Nom du membre</string>
+    <string name="ajouter">Ajouter</string>
+    <string name="aucun_membre">Aucun membre. Ajoutez les personnes du groupe.</string>
+    <string name="titre_soldes">Soldes</string>
+    <string name="solde_a_recevoir">doit recevoir</string>
+    <string name="solde_a_payer">doit payer</string>
+    <string name="solde_equilibre">à l\'équilibre</string>
+    <string name="total_groupe">Total des dépenses du groupe : %1$s</string>
+    <string name="titre_depenses">Dépenses</string>
+    <string name="hint_filtre_membre">Membre</string>
+    <string name="hint_filtre_categorie">Catégorie</string>
+    <string name="filtre_tous_membres">Tous les membres</string>
+    <string name="filtre_toutes_categories">Toutes les catégories</string>
+    <string name="aucune_depense">Aucune dépense enregistrée.</string>
+    <string name="aucune_depense_filtre">Aucune dépense ne correspond aux filtres.</string>
+    <string name="depense_detail">Payé par %1$s · %2$s · %3$d participant(s) · %4$s</string>
+    <string name="total_affiche">Affichées : %1$d — %2$s</string>
+    <string name="ajouter_depense">Ajouter une dépense</string>
+    <string name="voir_remboursements">Voir les remboursements</string>
+    <string name="msg_ajouter_membres_d_abord">Ajoutez d\'abord des membres au groupe.</string>
+
+    <!-- Dépense -->
+    <string name="titre_nouvelle_depense">Nouvelle dépense</string>
+    <string name="titre_modifier_depense">Modifier la dépense</string>
+    <string name="hint_description">Description (facultatif)</string>
+    <string name="hint_montant">Montant en dinars (ex. 12,500)</string>
+    <string name="hint_payeur">Payé par</string>
+    <string name="hint_categorie">Catégorie</string>
+    <string name="titre_participants">Participants concernés</string>
+    <string name="apercu_vide">Saisissez un montant et choisissez les participants pour voir la répartition.</string>
+    <string name="apercu_egal">Part de chacun : %1$s (%2$d participant(s))</string>
+    <string name="apercu_inegal">Parts : %1$s ou %2$s (%3$d participants, le reste en millimes est réparti)</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string name="supprimer_depense">Supprimer la dépense</string>
+    <string name="supprimer">Supprimer</string>
+    <string name="annuler">Annuler</string>
+    <string name="dialogue_supprimer_depense_titre">Supprimer la dépense ?</string>
+    <string name="dialogue_supprimer_depense_message">Cette dépense sera supprimée et les soldes seront recalculés.</string>
+
+    <!-- Remboursements -->
+    <string name="titre_remboursements">Remboursements</string>
+    <string name="titre_remboursements_groupe">Remboursements — %1$s</string>
+    <string name="rembs_equilibre">Tout est équilibré : personne ne doit rien à personne.</string>
+    <string name="rembs_aucune_depense">Aucune dépense : il n\'y a rien à rembourser.</string>
+    <string name="virement_texte">%1$s doit %2$s à %3$s</string>
+    <string name="marquer_regle">Marquer comme réglé</string>
+    <string name="titre_regles">Remboursements déjà réglés</string>
+    <string name="regle_texte">✓ %1$s a remboursé %2$s à %3$s</string>
+
+    <!-- Erreurs -->
+    <string name="err_groupe_vide">Saisissez le nom du groupe.</string>
+    <string name="err_groupe_doublon">Un groupe porte déjà ce nom.</string>
+    <string name="err_membre_vide">Saisissez le nom du membre.</string>
+    <string name="err_membre_doublon">Ce membre existe déjà dans le groupe.</string>
+    <string name="err_membre_utilise">Impossible : ce membre apparaît dans des dépenses ou des remboursements.</string>
+    <string name="err_montant_invalide">Montant invalide : utilisez des chiffres (ex. 12,500).</string>
+    <string name="err_montant_positif">Le montant doit être supérieur à 0.</string>
+    <string name="err_payeur_absent">Choisissez qui a payé.</string>
+    <string name="err_participants">Choisissez au moins un participant.</string>
+    <string name="desc_retour">Retour</string>
+</resources>
